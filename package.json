@@ -1,0 +1,48 @@
+{
+  "name": "logicnotes-mcp-server",
+  "version": "0.1.0",
+  "mcpName": "io.github.sharveen22/logicnotes",
+  "description": "Read-only MCP bridge for LogicNotes meeting notes, action items, transcripts, and CRM sync context.",
+  "type": "module",
+  "bin": {
+    "logicnotes-mcp": "./bin/logicnotes-mcp.js"
+  },
+  "files": [
+    "bin",
+    "docs",
+    "listings",
+    "scripts",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node ./bin/logicnotes-mcp.js --help",
+    "validate:publish": "node ./scripts/validate-publish-readiness.js",
+    "prepare:mcp-registry": "node ./scripts/prepare-mcp-registry.js",
+    "prepare:mcps-so": "node ./scripts/prepare-mcps-so-issue.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "logicnotes",
+    "meeting-notes",
+    "sales",
+    "crm",
+    "ai-search"
+  ],
+  "author": "Catalyst Growth Studio",
+  "license": "MIT",
+  "homepage": "https://uselogicnotes.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sharveen22/logicnotes-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sharveen22/logicnotes-mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

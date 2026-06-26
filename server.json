@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sharveen22/logicnotes",
+  "description": "Read-only MCP access to LogicNotes meeting notes, summaries, action items, transcripts, and CRM sync context.",
+  "repository": {
+    "url": "https://github.com/sharveen22/logicnotes-mcp-server",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "logicnotes-mcp-server",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LOGICNOTES_MCP_TOKEN",
+          "description": "LogicNotes MCP access token created in LogicNotes Settings > AI Agents.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "LOGICNOTES_MCP_ENDPOINT",
+          "description": "Optional LogicNotes MCP endpoint override. Defaults to the production endpoint.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
